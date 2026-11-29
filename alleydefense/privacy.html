@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>골목 디펜스 개인정보처리방침</title>
+<style>
+  /* Play 콘솔 '개인정보처리방침 URL'에 거는 공개 문서. 형식은 말굽소리 docs/privacy.html 과 맞췄다(같은 제작자로 보이게).
+     내용은 1.1.0(광고·결제 SDK 판) 기준 실제 동작과 맞춘다. 1.0.0 은 SDK 가 없어 이 문서보다 덜 모으는데,
+     방침이 앱보다 더 말하는 것은 문제가 안 되고 거꾸로는 위반이라 첫 게시부터 1.1.0 기준으로 둔다.
+     권한 목록은 tools/build-android.ps1 이 찍는 uses-permission 과 맞춘다. SDK 를 바꾸면 이 문서와 Play 데이터 보안 양식을 같이 고친다. */
+  :root { --bg: #F4F1EA; --card: #FFFFFF; --ink: #1C211E; --sub: #5F6863; --line: #E3DED3; --primary-ink: #1E3B32; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0F1312; --card: #232A27; --ink: #F4F1EA; --sub: #C0C7C2; --line: #3E4643; --primary-ink: #DFCBA4; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; color: var(--primary-ink); }
+  .sub { color: var(--sub); font-size: 14px; }
+  ol, ul { padding-left: 22px; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  a { color: var(--primary-ink); }
+</style>
+</head>
+<body>
+<main>
+<h1>골목 디펜스 개인정보처리방침</h1>
+<p class="sub">앱 골목 디펜스 · 개발자 SKHB · 시행일 2026년 11월 29일 · 문의 <a href="mailto:skhusband23@gmail.com">skhusband23@gmail.com</a></p>
+
+<p>골목 디펜스(이하 "앱")는 떡볶이집 앞 성벽을 지키는 게임입니다. 회원가입·로그인이 없고, <b>개발자는 개인정보를 직접 모으거나 서버에 저장하지 않습니다.</b> 앱은 무료이며 광고(보상형·전면)가 나오고, 광고를 없애는 한 번 구매(「광고 제거」)가 있습니다. 광고는 Google AdMob 이, 결제는 Google Play 가 처리합니다. 이 문서는 그 과정에서 Google 로 전달되는 정보와 휴대폰 안에 남는 게임 기록을 설명합니다.</p>
+
+<h2>1. 모으는 정보와 처리하는 곳</h2>
+<p>개발자에게는 서버가 없어 어떤 정보도 개발자에게 전달되지 않습니다. 다만 광고와 결제를 위해 아래 정보가 Google 에 전달됩니다.</p>
+<div class="table-wrap">
+<table>
+  <tr><th>받는 곳</th><th>정보</th><th>목적</th></tr>
+  <tr><td>Google AdMob<br>(Google LLC)</td><td>광고 ID, 기기 정보(모델·운영체제·언어·화면 크기), IP 주소로 추정한 대략적인 위치, 광고 노출·클릭 같은 앱 안 상호작용, 광고 SDK 오류·성능 진단 정보</td><td>광고 표시·광고 성과 측정·부정 클릭 방지</td></tr>
+  <tr><td>Google Play 결제<br>(Google LLC)</td><td>「광고 제거」 구매 내역. 결제 수단·청구지 같은 결제 정보는 Google Play 가 직접 받고 앱은 볼 수 없습니다. 앱은 구매했는지와 구매 확인 표시만 Google Play 에 묻고 답을 받습니다.</td><td>구매 처리·환불·다시 설치했을 때 구매 복원</td></tr>
+</table>
+</div>
+<p>Google 이 이 정보를 다루는 방식은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너의 사이트·앱에서 Google 이 데이터를 사용하는 방식</a>에 있습니다. Google 은 이 정보를 미국 등 국외 서버에서 처리할 수 있습니다.</p>
+<p>유럽경제지역·영국 등 동의가 필요한 지역에서는 앱이 처음 열릴 때 Google 동의 화면이 나오며, 동의를 받기 전에는 광고를 요청하지 않습니다. 맞춤 광고를 원하지 않으면 휴대폰 설정 → Google → 광고에서 광고 ID 를 삭제하거나 재설정할 수 있습니다.</p>
+
+<h2>2. 휴대폰에만 남는 게임 기록</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>정보</th><th>언제</th><th>왜</th></tr>
+  <tr><td>게임 진행: 가게 수익, 성벽 보강·강화 단계, 산 간판과 고른 간판, 판 수·최고 단계·최고 처치 수, 튜토리얼을 마쳤는지</td><td>판이 끝나거나 가게에서 무언가를 살 때</td><td>다음에 앱을 열었을 때 이어서 하기 위해</td></tr>
+  <tr><td>「광고 제거」를 가졌는지, 오늘 광고로 받은 보상 횟수와 날짜</td><td>구매하거나 광고 보상을 받을 때</td><td>광고를 끄고, 하루 보상 횟수를 지키기 위해</td></tr>
+  <tr><td>소리 켜기·끄기 설정</td><td>사용자가 바꿀 때</td><td>설정을 기억하기 위해</td></tr>
+</table>
+</div>
+<p>이 기록은 앱 전용 저장 공간의 파일 하나에만 저장되고 개발자에게 전달되지 않습니다. 휴대폰의 Google 백업에도 포함하지 않습니다.</p>
+
+<h2>3. 지우는 방법</h2>
+<ul>
+  <li>휴대폰 설정 → 애플리케이션 → 골목 디펜스 → 저장공간 → <b>데이터 삭제</b>를 누르면 게임 기록이 모두 지워집니다.</li>
+  <li>앱을 삭제해도 게임 기록이 함께 지워집니다. 개발자 서버에 남는 정보는 없습니다.</li>
+  <li>「광고 제거」 구매는 Google 계정에 남아 있어, 다시 설치하면 자동으로 복원됩니다. 구매 내역은 Google Play 에서 확인·환불 요청할 수 있습니다.</li>
+</ul>
+
+<h2>4. 권한</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>권한</th><th>왜</th></tr>
+  <tr><td>인터넷·네트워크 상태 확인</td><td>광고를 받고 구매를 확인하기 위해. 게임 화면 자체는 외부 주소에 접속하지 못하도록 막혀 있습니다.</td></tr>
+  <tr><td>광고 ID (com.google.android.gms.permission.AD_ID 등 광고 관련 권한)</td><td>Google AdMob 이 광고를 보이고 측정하기 위해</td></tr>
+  <tr><td>Google Play 결제 (com.android.vending.BILLING)</td><td>「광고 제거」 구매를 위해</td></tr>
+  <tr><td>절전 모드 해제·포그라운드 서비스</td><td>광고 SDK 가 내부 작업을 마치기 위해 씁니다. 화면에 알림을 띄우거나 위치를 쓰지 않습니다.</td></tr>
+</table>
+</div>
+<p>버튼을 누를 때의 짧은 진동은 Android 기본 터치 반응을 쓰며, 휴대폰의 진동·터치 반응 설정을 따릅니다.</p>
+
+<h2>5. 아동</h2>
+<p>앱은 만 13세 이상을 대상으로 합니다. 개발자는 아동을 포함해 누구의 개인정보도 직접 모으지 않습니다.</p>
+
+<h2>6. 개인정보 보호책임자와 문의</h2>
+<p>개인정보 보호책임자: SKHB 개발자 · <a href="mailto:skhusband23@gmail.com">skhusband23@gmail.com</a><br>
+개인정보 침해에 대한 신고·상담은 개인정보침해신고센터(국번 없이 118, privacy.kisa.or.kr), 개인정보분쟁조정위원회(1833-6972, www.kopico.go.kr)에도 할 수 있습니다.</p>
+
+<h2>7. 바뀐 내용</h2>
+<ul>
+  <li>2026년 11월 28일: 처음 시행.</li>
+  <li>2026년 11월 29일: 광고(Google AdMob)와 「광고 제거」 구매(Google Play 결제)를 넣으며 1·2·4·5절을 고쳤습니다.</li>
+</ul>
+</main>
+</body>
+</html>
